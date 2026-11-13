@@ -35,6 +35,16 @@
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Selected Projects</h2>
 
+      <article class="project project--text-only" id="reactive-control">
+        <div class="project-copy">
+          <h3>Structure vs. End-to-End in Reactive Control — Constraint layers under learned policies in MuJoCo</h3>
+          <p class="subtitle">Learning efficiency, collision avoidance, and CPU latency</p>
+          <p class="meta">Independent project · Oct 2026–present</p>
+          <p>I designed a MuJoCo study in which a simulated 7-DoF Franka Panda tracks a moving target around obstacles. The study compares end-to-end reinforcement learning with two matched task-space approaches. One uses damped least-squares inverse kinematics. The other adds joint-limit and collision constraints through a quadratic program.</p>
+          <p>The goal is to measure how those constraints affect learning efficiency and collisions, and how much CPU time they add per control step. I completed a preliminary benchmark of four quadratic programming solvers on an ARM CPU. Full controller timing and policy comparisons are planned.</p>
+        </div>
+      </article>
+
       <article class="project" id="pincercraft">
         <a class="project-image" href="assets/pincercraft-gameplay.png" aria-label="View PincerCraft gameplay screenshot at full size">
           <img src="assets/pincercraft-gameplay.png" alt="Minecraft gameplay with the agent Daedelus404 discussing storing collected wood in a chest." width="1824" height="1368" loading="lazy">

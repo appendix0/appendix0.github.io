@@ -48,6 +48,7 @@ footer a, .footer-date { white-space: nowrap; }
 }
 @media (min-width: 40rem) {
   .project { grid-template-columns: 200px minmax(0, 1fr); gap: var(--space-lg); }
+  .project--text-only { grid-template-columns: minmax(0, 1fr); }
   main { padding-top: 52px; }
 }
 @media print {
