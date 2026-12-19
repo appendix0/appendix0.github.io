@@ -27,7 +27,6 @@
         <a href="cv.pdf">CV</a><span aria-hidden="true">/</span>
         <a href="#projects">Projects</a>
       </nav>
-      <p><strong>Available for full-time research from December 10, 2026, following completion of military service.</strong></p>
       </div>
       <img class="portrait" src="assets/profile.jpeg" alt="Portrait of Joonsuh Yoon" width="626" height="1004">
     </header>
@@ -35,13 +34,17 @@
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Selected Projects</h2>
 
-      <article class="project project--text-only" id="reactive-control">
+      <article class="project" id="reactive-control">
+        <a class="project-image" href="assets/reactive-reach.webp" aria-label="View the reactive-reach rollout image at full size">
+          <img src="assets/reactive-reach.webp" alt="A simulated Franka Panda arm moving its hand past two red obstacles toward a green target." width="613" height="460" loading="lazy">
+        </a>
         <div class="project-copy">
-          <h3>Structure vs. End-to-End in Reactive Control — Constraint layers under learned policies in MuJoCo</h3>
-          <p class="subtitle">Learning efficiency, collision avoidance, and CPU latency</p>
-          <p class="meta">Independent project · Oct 2026–present</p>
-          <p>I designed a MuJoCo study in which a simulated 7-DoF Franka Panda tracks a moving target around obstacles. The study compares end-to-end reinforcement learning with two matched task-space approaches. One uses damped least-squares inverse kinematics. The other adds joint-limit and collision constraints through a quadratic program.</p>
-          <p>The goal is to measure how those constraints affect learning efficiency and collisions, and how much CPU time they add per control step. I completed a preliminary benchmark of four quadratic programming solvers on an ARM CPU. Full controller timing and policy comparisons are planned.</p>
+          <h3><a href="https://github.com/appendix0/reactive-reach">Structure vs. End-to-End in Reactive Control</a></h3>
+          <p class="subtitle">Constraint layers under learned policies in MuJoCo</p>
+          <p class="meta">Independent project · Oct–Dec 2026</p>
+          <p>I designed a MuJoCo study in which a simulated 7-DoF Franka Panda follows a moving target past up to two obstacles. Three reinforcement-learning arms differ only in how the policy’s command becomes joint motion: end-to-end joint velocities, task-space damped least-squares inverse kinematics, or a task-space command passed through a quadratic program that enforces joint-limit, speed, and collision constraints.</p>
+          <p>In a preregistered campaign on 200 held-out scenes, the quadratic-program arm succeeded in 76% of episodes and never touched an obstacle; the end-to-end arm succeeded in 5% and touched obstacles in 37%. A full constrained control step took 675 µs at the median on one ARM CPU core. Tuning favoured the task-space arms, so the gap does not show that end-to-end learning cannot solve the task.</p>
+          <div class="links"><a href="https://github.com/appendix0/reactive-reach">Code</a><span aria-hidden="true">/</span><a href="https://github.com/appendix0/reactive-reach#project-status">Results &amp; limitations</a><span aria-hidden="true">/</span><a href="https://github.com/appendix0/reactive-reach/blob/HEAD/results/campaign/REPORT.md">Full report</a></div>
         </div>
       </article>
 
@@ -109,7 +112,7 @@
         <li><span class="year">Aug 2024</span><span>Yonsei University Startup Support Foundation Competition — Award recipient</span></li>
       </ul>
     </section>
-    <footer><p>Layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>. <span class="footer-date">Updated October 2026.</span></p></footer>
+    <footer><p>Layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>. <span class="footer-date">Updated December 2026.</span></p></footer>
   </main>
 </body>
 </html>
